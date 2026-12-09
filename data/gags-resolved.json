@@ -1260,33 +1260,13 @@
     "dedicatedEpisodes": [],
     "host": "etienne",
     "key": "tiefkuehlpommes",
-    "episodeCount": 23,
-    "totalMentions": 29,
+    "episodeCount": 9,
+    "totalMentions": 14,
     "episodes": [
       {
         "number": 23,
         "title": "Peinliche Geheimnisse",
         "mentions": 2
-      },
-      {
-        "number": 29,
-        "title": "Synchronsprecher Eddi",
-        "mentions": 1
-      },
-      {
-        "number": 30,
-        "title": "Begegnungen im Park",
-        "mentions": 1
-      },
-      {
-        "number": 33,
-        "title": "Der Kimmen-Kärcher",
-        "mentions": 1
-      },
-      {
-        "number": 36,
-        "title": "Einbahnstrasse und Fleischwolf",
-        "mentions": 1
       },
       {
         "number": 51,
@@ -1296,31 +1276,6 @@
       {
         "number": 56,
         "title": "Arzt-Toilette",
-        "mentions": 1
-      },
-      {
-        "number": 58,
-        "title": "Froschschenkel",
-        "mentions": 1
-      },
-      {
-        "number": 64,
-        "title": "Soziale Isolierung",
-        "mentions": 1
-      },
-      {
-        "number": 85,
-        "title": "Was ist mit dem Suppenkasper passiert",
-        "mentions": 1
-      },
-      {
-        "number": 104,
-        "title": "Clubhouse",
-        "mentions": 1
-      },
-      {
-        "number": 117,
-        "title": "Plastik grillen",
         "mentions": 1
       },
       {
@@ -1344,39 +1299,14 @@
         "mentions": 2
       },
       {
-        "number": 168,
-        "title": "Keine Fotos bitte!",
-        "mentions": 2
-      },
-      {
-        "number": 240,
-        "title": "Stress mit der security",
-        "mentions": 1
-      },
-      {
         "number": 292,
         "title": "Wairwolf",
-        "mentions": 1
-      },
-      {
-        "number": 296,
-        "title": "Hokuspokus in Folge 299",
         "mentions": 1
       },
       {
         "number": 313,
         "title": "Das Küken und die Grillsaison",
         "mentions": 3
-      },
-      {
-        "number": 315,
-        "title": "Klebrige Froschzunge",
-        "mentions": 1
-      },
-      {
-        "number": 354,
-        "title": "Die Kongruenz schläft nicht",
-        "mentions": 1
       }
     ]
   }

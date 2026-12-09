@@ -14,9 +14,10 @@ const GAGS_FILE = join(DATA_DIR, "running-gags.json");
 
 // Die Jingle-Zeile "Du hast nicht ernsthaft versucht, Tiefkühlpommes in der
 // Mikrowelle zu machen." gehört zum Intro/Outro jeder Folge, nicht zum Inhalt.
-// Transkriptionen schreiben sie uneinheitlich ("dich", "Tiefkühlpumpe",
-// "tiefgekühlt Puppen"), daher bewusst tolerant matchen.
-const JINGLE_LINE = /du hast(?:\s+(?:dich|nicht|es))?\s+ernsthaft versucht[^.]{0,200}\./gi;
+// Die Transkriptionen schreiben sie uneinheitlich: "nicht", "dich", "mich"
+// (häufigste Fehlschreibung), "es", oder ganz ohne Negation. Deshalb bewusst
+// breit matchen: "du hast <bis zu 40 Zeichen> ernsthaft versucht ... ."
+const JINGLE_LINE = /du hast[^.]{0,40}ernsthaft versucht[^.]{0,200}\./gi;
 
 // Stop words for top-word extraction (German + casual filler words)
 const STOP_WORDS = new Set([
