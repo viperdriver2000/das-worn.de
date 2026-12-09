@@ -64,7 +64,7 @@
   "tiefkuehlpommes": {
     "name": "Tiefkühlpommes in der Mikrowelle",
     "emoji": "🍟",
-    "description": "Etienne hat einmal allen Ernstes versucht, Tiefkühlpommes in der Mikrowelle zuzubereiten. Diese eine Tat hat solche Schmach hervorgerufen, dass sie in den offiziellen Intro-Jingle aufgenommen wurde: 'Du hast nicht ernsthaft versucht, Tiefkühlpommes in der Mikrowelle zu machen.' Die Folgenzählung ignoriert diesen Jingle (ignoreIntro) — sonst stünde hier praktisch jede Folge.",
+    "description": "Etienne hat einmal allen Ernstes versucht, Tiefkühlpommes in der Mikrowelle zuzubereiten. Diese eine Tat hat solche Schmach hervorgerufen, dass sie in den offiziellen Intro-Jingle aufgenommen wurde: 'Du hast nicht ernsthaft versucht, Tiefkühlpommes in der Mikrowelle zu machen.' Die Folgenzählung ignoriert diesen Jingle (ignoreIntro) und zählt nur Erwähnungen im Inhalt — klar auf den Gag bezogen sind #23, #51, #56, #154 (die Original-Anekdote), #292 und #313; in #130, #131 und #153 fällt das Wort nur in allgemeinen Pommes-/Backofen-Gesprächen.",
     "origin": "Die ursprüngliche Tat liegt im Dunkeln, aber das Intro begleitet die Hörer seitdem.",
     "pattern": "tiefk(ü|ue)hl[\\s-]?pommes",
     "ignoreIntro": true,
