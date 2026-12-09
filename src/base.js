@@ -1,4 +1,4 @@
-// Deployment-Kontext für das Node-Deployment.
+// Deployment-Kontext (Base-Path + Site-URL) für Worker und Node.
 //
 // Standard ist die Domain-Wurzel (https://das-worn.de) – dort sind BASE_PATH und
 // die daraus gebauten Links leer bzw. unverändert. Für einen Betrieb unter einem
@@ -6,15 +6,25 @@
 // BASE_PATH=/das-worn gesetzt; alle internen Links, Asset-URLs und Sitemap-Einträge
 // bekommen dann dieses Präfix. Der Proxy strippt es vor dem Weiterleiten an die App.
 //
-// Auf Cloudflare Workers existiert kein `process` – dort bleibt alles wie bisher.
-const env = typeof process !== "undefined" && process.env ? process.env : {};
+// Auf Cloudflare Workers gibt es kein `process`; dort kommen die Werte aus den
+// `[vars]`-Bindings über `initBase(c.env)` in der Middleware. Node liest sie beim
+// Start aus `process.env` – das Verhalten dort bleibt unverändert.
+const procEnv = typeof process !== "undefined" && process.env ? process.env : {};
 
-export const BASE_PATH = (env.BASE_PATH || "").replace(/\/+$/, "");
+const read = (env) => ({
+  basePath: (env.BASE_PATH || "").replace(/\/+$/, ""),
+  siteUrl: (env.SITE_URL || "https://das-worn.de").replace(/\/+$/, ""),
+});
 
-export const SITE_URL = (env.SITE_URL || "https://das-worn.de").replace(/\/+$/, "");
+export const cfg = read(procEnv);
+
+/** Setzt Base-Path und Site-URL für den aktuellen Request (Workers: c.env). */
+export function initBase(requestEnv) {
+  Object.assign(cfg, read({ ...procEnv, ...(requestEnv || {}) }));
+}
 
 /** Interner Pfad -> URL inkl. Unterpfad-Präfix. */
-export const u = (path) => `${BASE_PATH}${path}`;
+export const u = (path) => `${cfg.basePath}${path}`;
 
 /** Absolute URL (Canonical, og:url, Sitemap) inkl. Unterpfad. */
-export const abs = (path = "/") => `${SITE_URL}${BASE_PATH}${path}`;
+export const abs = (path = "/") => `${cfg.siteUrl}${cfg.basePath}${path}`;

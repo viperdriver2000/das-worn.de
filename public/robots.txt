@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://das-worn.de/sitemap.xml
+Sitemap: https://das-wornde.viperdriver2000.workers.dev/sitemap.xml

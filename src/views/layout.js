@@ -1,7 +1,7 @@
 // HTML layout & shared building blocks.
 // Plain template literals; SafeHtml class lets nested html`` not get escaped.
 
-import { BASE_PATH, SITE_URL, abs, u } from "../base.js";
+import { cfg, abs, u } from "../base.js";
 
 class SafeHtml {
   constructor(s) { this.s = s; }
@@ -52,7 +52,7 @@ export function layout({ title, body, currentNav = "", description, ogImage, ogT
   const desc = description || DEFAULT_DESCRIPTION;
   const img = ogImage || DEFAULT_OG_IMAGE;
   const type = ogType || "website";
-  const canonical = path && path !== "/" ? abs(path) : BASE_PATH ? `${SITE_URL}${BASE_PATH}/` : SITE_URL;
+  const canonical = path && path !== "/" ? abs(path) : cfg.basePath ? `${cfg.siteUrl}${cfg.basePath}/` : cfg.siteUrl;
   const fullTitle = title ? `${title} – ${SITE_NAME}` : SITE_NAME;
   const navItems = [
     { href: u("/"), label: "Start", id: "start" },

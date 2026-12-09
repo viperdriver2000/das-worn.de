@@ -2,6 +2,9 @@ name = "das-wornde"
 main = "src/index.js"
 compatibility_date = "2025-05-01"
 
+[vars]
+SITE_URL = "https://das-wornde.viperdriver2000.workers.dev"
+
 [assets]
 directory = "./public"
 binding = "ASSETS"

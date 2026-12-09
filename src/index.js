@@ -19,12 +19,13 @@ import {
 } from "./views/pages.js";
 import { handleChat } from "./api/chat.js";
 import businessIdeas from "../data/business-ideas.json";
-import { abs, u } from "./base.js";
+import { abs, u, initBase } from "./base.js";
 
 const app = new Hono();
 
 // Tiny security & caching defaults
 app.use("*", async (c, next) => {
+  initBase(c.env);
   await next();
   c.header("X-Content-Type-Options", "nosniff");
   c.header("Referrer-Policy", "strict-origin-when-cross-origin");
