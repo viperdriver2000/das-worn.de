@@ -12,6 +12,12 @@ const OUT_FILE = join(DATA_DIR, "episodes.json");
 const OVERRIDES_FILE = join(DATA_DIR, "raetsel-overrides.json");
 const GAGS_FILE = join(DATA_DIR, "running-gags.json");
 
+// Die Jingle-Zeile "Du hast nicht ernsthaft versucht, Tiefkühlpommes in der
+// Mikrowelle zu machen." gehört zum Intro/Outro jeder Folge, nicht zum Inhalt.
+// Transkriptionen schreiben sie uneinheitlich ("dich", "Tiefkühlpumpe",
+// "tiefgekühlt Puppen"), daher bewusst tolerant matchen.
+const JINGLE_LINE = /du hast(?:\s+(?:dich|nicht|es))?\s+ernsthaft versucht[^.]{0,200}\./gi;
+
 // Stop words for top-word extraction (German + casual filler words)
 const STOP_WORDS = new Set([
   // Articles & pronouns
@@ -242,6 +248,11 @@ async function main() {
   if (existsSync(GAGS_FILE)) {
     gagDefs = JSON.parse(readFileSync(GAGS_FILE, "utf-8"));
   }
+  // Der gesungene Intro-/Outro-Jingle läuft vor (und oft nach) jeder Folge und
+  // enthält selbst Gag-Material: "Du hast nicht ernsthaft versucht, Tiefkühlpommes
+  // in der Mikrowelle zu machen." Für Gags mit `ignoreIntro: true` wird diese
+  // Zeile vor dem Zählen entfernt — sonst wäre die Folgenzahl praktisch die
+  // Folgenzahl des Podcasts.
   // Pre-compile gag patterns
   const gagPatterns = {};
   for (const [key, gag] of Object.entries(gagDefs)) {
@@ -282,7 +293,8 @@ async function main() {
     const gagsInEp = [];
     for (const [key, re] of Object.entries(gagPatterns)) {
       const globalRe = new RegExp(re.source, "gi");
-      const matches = cleaned.match(globalRe);
+      const haystack = gagDefs[key].ignoreIntro ? cleaned.replace(JINGLE_LINE, " ") : cleaned;
+      const matches = haystack.match(globalRe);
       if (matches && matches.length) {
         gagStats[key].totalMentions += matches.length;
         gagStats[key].episodes.push({

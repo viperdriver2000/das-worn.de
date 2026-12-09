@@ -1,12 +1,14 @@
 {
-  "_comment": "Running Gags / Lore. Felder: name (Anzeigename), emoji, description (Hintergrund), origin (kurzer Erst-Vorfall), pattern (Regex-Pattern für Folgenzählung, ohne Flags), dedicatedEpisodes (Folgen-Nummern mit eigener Folge zum Thema), host (welcher Host es eingeführt hat).",
+  "_comment": "Running Gags / Lore. Felder: name (Anzeigename), emoji, description (Hintergrund), origin (kurzer Erst-Vorfall), pattern (Regex-Pattern für Folgenzählung, ohne Flags), ignoreIntro (true = Intro-/Outro-Jingle-Zeilen nicht mitzählen), dedicatedEpisodes (Folgen-Nummern mit eigener Folge zum Thema), host (welcher Host es eingeführt hat).",
   "kreidefrau": {
     "name": "Die Kreidefrau",
     "emoji": "🖍️",
     "description": "Eine Frau in Jochens Viertel schreibt mit Kreide Anti-Müll-Botschaften auf den Bürgersteig: 'Wirf keinen Müll und keine Kippen auf die Erde'. Jochen sieht sie öfter, hat aber laut eigener Aussage festgestellt, dass sie 'immun gegen alle Waffen' sei, die ihm zur Verfügung stehen – inklusive Rechtschreib-Korrekturen. Die Kreidefrau erlangt im Laufe des Podcasts Berühmtheit: Hörer schicken Fotos von ihren Kreidezeichnungen, sogar das Umweltbundesamt postet welche auf Instagram.",
     "origin": "Erste Sichtung dokumentiert in Folge #30. Es gibt eine eigene Themenfolge #35 'Die Rückkehr der Kreidefrau'.",
     "pattern": "kreidefra[uw]",
-    "dedicatedEpisodes": [35],
+    "dedicatedEpisodes": [
+      35
+    ],
     "host": "jochen"
   },
   "porsche": {
@@ -24,7 +26,9 @@
     "description": "Beim Kauf eines Hauses werden Schränke und ein alter Geigenkasten zurückgelassen. Im Kasten steht 'Antonius Stradivari, Cremonensis 1730'. Echt oder Fake? Wenn echt, wären die Hosts auf einen Schlag Millionäre. Die Antwort bleibt offen – das Wiki wäre dann vermutlich aus Marketing-Gründen kein Wiki mehr.",
     "origin": "Eigene Folge #54 'Stradivari'.",
     "pattern": "stradivari",
-    "dedicatedEpisodes": [54],
+    "dedicatedEpisodes": [
+      54
+    ],
     "host": "jochen"
   },
   "poppy": {
@@ -51,15 +55,19 @@
     "description": "Eine offenbar wahre Geschichte aus dem Bekanntenkreis um einen Hochdruckreiniger und sehr persönliche Hygiene. Der 'Kimmen-Kärcher' hat eine eigene Folge und kehrt später als 'Return of the Kärcher-Gang' (#307) zurück.",
     "origin": "Eigene Folge #33 'Der Kimmen-Kärcher', Rückkehr in #307.",
     "pattern": "k(ä|ae)rcher",
-    "dedicatedEpisodes": [33, 307],
+    "dedicatedEpisodes": [
+      33,
+      307
+    ],
     "host": "georg"
   },
   "tiefkuehlpommes": {
     "name": "Tiefkühlpommes in der Mikrowelle",
     "emoji": "🍟",
-    "description": "Etienne hat einmal allen Ernstes versucht, Tiefkühlpommes in der Mikrowelle zuzubereiten. Diese eine Tat hat solche Schmach hervorgerufen, dass sie in den offiziellen Intro-Jingle aufgenommen wurde: 'Du hast nicht ernsthaft versucht, Tiefkühlpommes in der Mikrowelle zu machen.' Der Wiki-Stat-Counter 'Pommes' geht zu wesentlichen Teilen darauf zurück.",
+    "description": "Etienne hat einmal allen Ernstes versucht, Tiefkühlpommes in der Mikrowelle zuzubereiten. Diese eine Tat hat solche Schmach hervorgerufen, dass sie in den offiziellen Intro-Jingle aufgenommen wurde: 'Du hast nicht ernsthaft versucht, Tiefkühlpommes in der Mikrowelle zu machen.' Die Folgenzählung ignoriert diesen Jingle (ignoreIntro) — sonst stünde hier praktisch jede Folge.",
     "origin": "Die ursprüngliche Tat liegt im Dunkeln, aber das Intro begleitet die Hörer seitdem.",
     "pattern": "tiefk(ü|ue)hl[\\s-]?pommes",
+    "ignoreIntro": true,
     "dedicatedEpisodes": [],
     "host": "etienne"
   }
