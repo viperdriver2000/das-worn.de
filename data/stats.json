@@ -1,30 +1,30 @@
 {
-  "episodeCount": 387,
+  "episodeCount": 388,
   "skippedRaetselCount": 0,
-  "totalWords": 5540301,
-  "totalChars": 32488386,
-  "avgWords": 14316,
+  "totalWords": 5555291,
+  "totalChars": 32576516,
+  "avgWords": 14318,
   "winners": {
     "etienne": 168,
     "jochen": 135,
     "georg": 20,
-    "unknown": 78,
+    "unknown": 79,
     "beidenEpisodes": 12,
-    "riddleCount": 404
+    "riddleCount": 405
   },
   "totalMentions": {
-    "etienne": 3625,
-    "jochen": 6707,
-    "georg": 3972
+    "etienne": 3635,
+    "jochen": 6730,
+    "georg": 3980
   },
   "topGlobal": [
     {
       "word": "diese",
-      "count": 9227
+      "count": 9261
     },
     {
       "word": "jochen",
-      "count": 5650
+      "count": 5673
     },
     {
       "word": "zwei",
@@ -32,7 +32,7 @@
     },
     {
       "word": "podcast",
-      "count": 4498
+      "count": 4512
     },
     {
       "word": "dieser",
@@ -40,7 +40,7 @@
     },
     {
       "word": "dieses",
-      "count": 2308
+      "count": 2331
     },
     {
       "word": "drei",
@@ -51,12 +51,12 @@
       "count": 2045
     },
     {
-      "word": "auto",
-      "count": 1969
+      "word": "ahnung",
+      "count": 1982
     },
     {
-      "word": "ahnung",
-      "count": 1967
+      "word": "auto",
+      "count": 1969
     },
     {
       "word": "georg",
@@ -64,7 +64,7 @@
     },
     {
       "word": "anderen",
-      "count": 1584
+      "count": 1599
     },
     {
       "word": "moment",
@@ -80,7 +80,7 @@
     },
     {
       "word": "gedacht",
-      "count": 952
+      "count": 968
     },
     {
       "word": "drauf",
@@ -249,20 +249,20 @@
   ],
   "totalFun": {
     "haha": 29,
-    "quatsch": 821,
-    "cool": 1512,
-    "geil": 4338,
-    "krass": 976,
+    "quatsch": 822,
+    "cool": 1523,
+    "geil": 4365,
+    "krass": 979,
     "digga": 29,
-    "alter": 1835,
-    "scheisse": 3503,
-    "leute": 9923,
-    "tschuess": 924,
-    "podcast": 6506,
+    "alter": 1837,
+    "scheisse": 3511,
+    "leute": 9956,
+    "tschuess": 928,
+    "podcast": 6525,
     "pommes": 430,
     "nettetal": 4,
     "lobberich": 119,
     "nordfriese": 2
   },
-  "estimatedHours": 710
+  "estimatedHours": 712
 }

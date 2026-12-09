@@ -6787,5 +6787,14 @@
       "georg": 1
     },
     "_riddleCount": 1
+  },
+  "388": {
+    "winner": null,
+    "question": "Warum lief Mr. Bean in den 90ern nicht in Italien?",
+    "answer": "Rowan Atkinson nutzte am Anfang seinen Einfluss, um die Ausstrahlung in Italien zu verzoegern - damit er dort weiter unerkannt Urlaub machen konnte. Laut seiner eigenen Aussage war die Serie so erfolgreich, dass er befuerchtete, ueberall erkannt zu werden.",
+    "notes": "Loeser nicht eindeutig zuzuordnen (keine Sprecher-Diarisierung). Die richtige Antwort faellt im Dialog ('Er will nicht erkannt werden in Italien. Ja! Nein! Das ist mein Punkt.'), danach wird nur noch die offizielle Loesung vorgelesen - ohne Namensnennung oder 'du hast geloest'.",
+    "skipped": false,
+    "_source": "transcript-mine-2026-12-09",
+    "_confidence": "low"
   }
 }
