@@ -5283,5 +5283,28 @@
     "episodeNumber": 388,
     "episodeTitle": "Misery Likes Company",
     "_source": "transcript-mine-2026-12-09"
+  },
+  "389": {
+    "hasIdea": true,
+    "ideas": [
+      {
+        "name": "Merchandise-Lootboxen",
+        "summary": "Lootboxen mit eigenem Merch (Socken, Shirts, Hoodies) als Zusatzverkauf - Ueberraschungspaket statt gezieltem Kauf, um Fans mehr Geld aus der Tasche zu ziehen.",
+        "originator": "unknown",
+        "viability": "halbernst",
+        "category": "Handel"
+      },
+      {
+        "name": "Pilotenschule gegen Gehaltsbeteiligung",
+        "summary": "Eigene Piloten-/Pilotinnenschule, die die Ausbildung uebernimmt und dafuer die Haelfte des Gehalts bis zum Lebensende einbehaelt - als Antwort auf 'Piloten verdienen zu viel im Vergleich zu Busfahrern'.",
+        "originator": "unknown",
+        "viability": "witz",
+        "category": "Dienstleistung"
+      }
+    ],
+    "notes": "Die Lootboxen werden explizit als 'super Idee' eingefuehrt, die Pilotenschule bleibt ein Running Gag im Pilotengespraech.",
+    "episodeNumber": 389,
+    "episodeTitle": "Mayday!",
+    "_source": "transcript-mine-2026-12-15"
   }
 }

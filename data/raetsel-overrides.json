@@ -6796,5 +6796,14 @@
     "skipped": false,
     "_source": "transcript-mine-2026-12-09",
     "_confidence": "low"
+  },
+  "389": {
+    "winner": null,
+    "question": "Was hat ein britischer Saenger mit seiner eigenen Kniescheibe gemacht?",
+    "answer": "Er liess sich die beiden schwer beschaedigten Kniescheiben durch Implantate ersetzen und aus dem entfernten Knochen von einem Londoner Juwelier eine Halskette und spaeter eine Brosche fertigen.",
+    "notes": "Kneipenquiz-Raetsel, von Etienne eingebracht. Im Frage-Antwort-Spiel geloest ('Das ist die Kniescheibe' -> 'Es ist seine eigene Kniescheibe. Das ist richtig.'), Punkt wird vergeben ('Kriegt er bei den Punkten'), aber ohne Namensnennung - kein Sieger belegbar. Der Name des Saengers kommt im Transkript nicht vor.",
+    "skipped": false,
+    "_source": "transcript-mine-2026-12-15",
+    "_confidence": "low"
   }
 }

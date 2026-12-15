@@ -1,26 +1,26 @@
 {
-  "episodeCount": 388,
+  "episodeCount": 389,
   "skippedRaetselCount": 0,
-  "totalWords": 5555291,
-  "totalChars": 32576516,
-  "avgWords": 14318,
+  "totalWords": 5569329,
+  "totalChars": 32659772,
+  "avgWords": 14317,
   "winners": {
     "etienne": 168,
     "jochen": 135,
     "georg": 20,
-    "unknown": 79,
+    "unknown": 80,
     "beidenEpisodes": 12,
-    "riddleCount": 405
+    "riddleCount": 406
   },
   "totalMentions": {
-    "etienne": 3635,
-    "jochen": 6730,
-    "georg": 3980
+    "etienne": 3644,
+    "jochen": 6741,
+    "georg": 3986
   },
   "topGlobal": [
     {
       "word": "diese",
-      "count": 9261
+      "count": 9280
     },
     {
       "word": "jochen",
@@ -28,7 +28,7 @@
     },
     {
       "word": "zwei",
-      "count": 5029
+      "count": 5044
     },
     {
       "word": "podcast",
@@ -48,15 +48,15 @@
     },
     {
       "word": "euro",
-      "count": 2045
+      "count": 2071
     },
     {
       "word": "ahnung",
-      "count": 1982
+      "count": 1995
     },
     {
       "word": "auto",
-      "count": 1969
+      "count": 1987
     },
     {
       "word": "georg",
@@ -84,7 +84,7 @@
     },
     {
       "word": "drauf",
-      "count": 934
+      "count": 951
     },
     {
       "word": "dran",
@@ -124,7 +124,7 @@
     },
     {
       "word": "idee",
-      "count": 532
+      "count": 544
     },
     {
       "word": "kinder",
@@ -249,20 +249,20 @@
   ],
   "totalFun": {
     "haha": 29,
-    "quatsch": 822,
-    "cool": 1523,
-    "geil": 4365,
-    "krass": 979,
+    "quatsch": 824,
+    "cool": 1525,
+    "geil": 4374,
+    "krass": 981,
     "digga": 29,
-    "alter": 1837,
-    "scheisse": 3511,
-    "leute": 9956,
-    "tschuess": 928,
-    "podcast": 6525,
+    "alter": 1839,
+    "scheisse": 3522,
+    "leute": 9975,
+    "tschuess": 929,
+    "podcast": 6538,
     "pommes": 430,
     "nettetal": 4,
     "lobberich": 119,
     "nordfriese": 2
   },
-  "estimatedHours": 712
+  "estimatedHours": 714
 }
